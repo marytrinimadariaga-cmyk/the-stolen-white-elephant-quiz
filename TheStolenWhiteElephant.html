@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>The Stolen White Elephant - Interactive Study App</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222;background:#fff}
+    header{background:#b30000;color:#fff;padding:18px;text-align:center}
+    header img{max-width:140px;margin-top:8px;border-radius:6px}
+    nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px;background:#fff;border-bottom:1px solid #eee}
+    .nav-btn{background:#fff;border:2px solid #b30000;color:#b30000;padding:8px 12px;border-radius:12px;cursor:pointer;font-weight:600}
+    .nav-btn.active{background:#b30000;color:#fff}
+    main{max-width:1000px;margin:18px auto;padding:0 16px}
+    section{display:none;padding:14px 6px;border-radius:12px}
+    section.active{display:block;box-shadow:0 10px 20px rgba(0,0,0,.06);background:#fff}
+    h2{color:#b30000}
+    img.lesson-img{width:100%;max-width:760px;border-radius:10px;margin:12px 0}
+    .question{margin:14px 0;padding:12px;border-radius:8px;background:#f8f8f8;text-align:left}
+    .feedback{font-weight:700;margin-top:10px}
+    footer{padding:14px;text-align:center;color:#666;font-size:.9em}
+    @media (max-width:700px){ .nav-btn{padding:8px 10px;font-size:.95em} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Stolen White Elephant</h1>
+    <img src="https://www.helbling.com/es/en/cover/371140261/cover_width_288" alt="Book cover">
+  </header>
+
+  <nav id="mainNav" aria-label="Main navigation">
+    <!-- Use data-target instead of inline onclick -->
+    <button class="nav-btn" data-target="intro">Introduction</button>
+    <button class="nav-btn" data-target="characters">Characters</button>
+    <button class="nav-btn" data-target="summary">Chapter Summary</button>
+    <button class="nav-btn" data-target="themes">Main Themes</button>
+    <button class="nav-btn" data-target="quiz">Quiz</button>
+  </nav>
+
+  <main>
+    <!-- INTRO -->
+    <section id="intro" class="active" aria-labelledby="introTitle">
+      <h2 id="introTitle">Introduction</h2>
+      <p>
+        "The Stolen White Elephant" is a humorous short story by Mark Twain. It tells the tale of a white elephant that is lost
+        during transport. The story uses satire, irony and exaggerated detective procedures to create comedy and to criticize bureaucracy.
+      </p>
+      <img class="lesson-img" src="https://blog.wcs.org/photo/wp-content/uploads/2014/07/DSC_73201.jpg" alt="White elephant">
+    </section>
+
+    <!-- CHARACTERS -->
+    <section id="characters" aria-labelledby="charTitle">
+      <h2 id="charTitle">Characters</h2>
+      <ul style="text-align:left;max-width:820px;margin:0 auto;">
+        <li><strong>The White Elephant:</strong> A royal gift.</li>
+        <li><strong>Inspectors/Detectives:</strong> Officials who manage (and complicate) the investigation.</li>
+        <li><strong>King of Siam:</strong> Owner of the elephant.</li>
+        <li><strong>Narrator:</strong> Mark Twain’s voice — witty and ironic.</li>
+      </ul>
+      <img class="lesson-img" src="https://images.immediate.co.uk/production/volatile/sites/7/2019/08/167.GettyImages-561131679-a26332c.jpg" alt="Characters">
+    </section>
+
+    <!-- SUMMARY -->
+    <section id="summary" aria-labelledby="sumTitle">
+      <h2 id="sumTitle">Chapter Summary</h2>
+      <p style="max-width:820px;margin:0 auto;">
+        The story follows the loss of the white elephant and the subsequent investigation. The detectives overreact, follow bad leads and create more confusion.
+        Twain highlights the absurdity of human pride and institutional incompetence.
+      </p>
+      <img class="lesson-img" src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Lord_White_Elephant.jpg" alt="Chapter summary image">
+    </section>
+
+    <!-- THEMES -->
+    <section id="themes" aria-labelledby="themesTitle">
+      <h2 id="themesTitle">Main Themes</h2>
+      <ul style="text-align:left;max-width:820px;margin:0 auto;">
+        <li><strong>Satire of Bureaucracy</strong></li>
+        <li><strong>Irony and Exaggeration</strong></li>
+        <li><strong>Miscommunication and Human Error</strong></li>
+      </ul>
+      <img class="lesson-img" src="https://i.pinimg.com/474x/af/04/81/af04816a635f0a526a51c7d5cde42eb2.jpg" alt="Themes">
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" aria-labelledby="quizTitle">
+      <h2 id="quizTitle">Quiz (10 questions)</h2>
+
+      <form id="quizForm">
+        <label style="display:block;text-align:left;max-width:820px;margin:0 auto">
+          <strong>Name:</strong><br>
+          <input name="name" type="text" required style="padding:8px;width:100%;max-width:420px;border-radius:6px;border:1px solid #ccc">
+        </label>
+        <br>
+        <label style="display:block;text-align:left;max-width:820px;margin:0 auto">
+          <strong>Grade (e.g. 7A):</strong><br>
+          <input name="grade" type="text" required style="padding:8px;width:100%;max-width:200px;border-radius:6px;border:1px solid #ccc">
+        </label>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>1) Who wrote "The Stolen White Elephant"?</p>
+          <label><input type="radio" name="q1" value="Mark Twain"> Mark Twain</label><br>
+          <label><input type="radio" name="q1" value="Charles Dickens"> Charles Dickens</label><br>
+          <label><input type="radio" name="q1" value="Jane Austen"> Jane Austen</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>2) Where did the White Elephant come from?</p>
+          <label><input type="radio" name="q2" value="Siam"> Siam (Thailand)</label><br>
+          <label><input type="radio" name="q2" value="India"> India</label><br>
+          <label><input type="radio" name="q2" value="Africa"> Africa</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>3) Who was supposed to receive the White Elephant?</p>
+          <label><input type="radio" name="q3" value="Queen Victoria"> Queen Victoria</label><br>
+          <label><input type="radio" name="q3" value="President"> The President</label><br>
+          <label><input type="radio" name="q3" value="Prime Minister"> The Prime Minister</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>4) What literary device is used heavily?</p>
+          <label><input type="radio" name="q4" value="Satire"> Satire</label><br>
+          <label><input type="radio" name="q4" value="Romance"> Romance</label><br>
+          <label><input type="radio" name="q4" value="Horror"> Horror</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>5) Which animal is central to the story?</p>
+          <label><input type="radio" name="q5" value="Elephant"> Elephant</label><br>
+          <label><input type="radio" name="q5" value="Horse"> Horse</label><br>
+          <label><input type="radio" name="q5" value="Tiger"> Tiger</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>6) Twain (the author) was from which country?</p>
+          <label><input type="radio" name="q6" value="USA"> USA</label><br>
+          <label><input type="radio" name="q6" value="UK"> UK</label><br>
+          <label><input type="radio" name="q6" value="France"> France</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>7) What does the White Elephant symbolize?</p>
+          <label><input type="radio" name="q7" value="Wealth"> Wealth</label><br>
+          <label><input type="radio" name="q7" value="Anger"> Anger</label><br>
+          <label><input type="radio" name="q7" value="Weakness"> Weakness</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>8) How do the detectives appear?</p>
+          <label><input type="radio" name="q8" value="Incompetent"> Incompetent</label><br>
+          <label><input type="radio" name="q8" value="Brilliant"> Brilliant</label><br>
+          <label><input type="radio" name="q8" value="Silent"> Silent</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>9) The genre best fits:</p>
+          <label><input type="radio" name="q9" value="Comedy"> Comedy</label><br>
+          <label><input type="radio" name="q9" value="Drama"> Drama</label><br>
+          <label><input type="radio" name="q9" value="SciFi"> Science Fiction</label>
+        </div>
+
+        <div class="question" style="max-width:820px;margin:12px auto;">
+          <p>10) What does Twain criticize?</p>
+          <label><input type="radio" name="q10" value="Bureaucracy"> Bureaucracy</label><br>
+          <label><input type="radio" name="q10" value="Love"> Love</label><br>
+          <label><input type="radio" name="q10" value="Nature"> Nature</label>
+        </div>
+
+        <p style="text-align:center">
+          <button type="submit" style="padding:10px 18px;border-radius:10px;background:#b30000;color:#fff;border:none;cursor:pointer">Submit Quiz</button>
+        </p>
+      </form>
+
+      <div id="quizResult" class="feedback" aria-live="polite" style="text-align:center"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Made for 7th grade — All content in English</small>
+  </footer>
+
+  <script>
+    (function(){
+      // Expose showSection to global scope (for manual calls if needed)
+      window.showSection = function(id) {
+        console.log("showSection called:", id);
+        const sections = document.querySelectorAll("main section");
+        sections.forEach(s => s.classList.remove("active"));
+        const target = document.getElementById(id);
+        if (target) {
+          target.classList.add("active");
+        } else {
+          console.warn("No section with id:", id);
+        }
+        // Update active state on nav buttons
+        document.querySelectorAll(".nav-btn").forEach(btn=>{
+          btn.classList.toggle("active", btn.dataset.target === id);
+        });
+      };
+
+      document.addEventListener("DOMContentLoaded", function(){
+        // Attach click handlers to nav buttons (safer than inline onclick)
+        document.querySelectorAll(".nav-btn").forEach(btn=>{
+          btn.addEventListener("click", function(e){
+            const id = btn.getAttribute("data-target");
+            console.log("Nav clicked, target:", id);
+            window.showSection(id);
+          });
+        });
+
+        // Ensure initial active nav state matches shown section
+        const firstActive = document.querySelector("main section.active");
+        if (firstActive) {
+          const id = firstActive.id;
+          document.querySelectorAll(".nav-btn").forEach(btn=>{
+            btn.classList.toggle("active", btn.dataset.target === id);
+          });
+        }
+
+        // Quiz behaviour
+        const quizForm = document.getElementById("quizForm");
+        quizForm.addEventListener("submit", function(ev){
+          ev.preventDefault();
+          // Calculate score
+          const correct = {
+            q1: "Mark Twain",
+            q2: "Siam",
+            q3: "Queen Victoria",
+            q4: "Satire",
+            q5: "Elephant",
+            q6: "USA",
+            q7: "Wealth",
+            q8: "Incompetent",
+            q9: "Comedy",
+            q10: "Bureaucracy"
+          };
+          let score = 0;
+          for (let i=1;i<=10;i++){
+            const name = "q" + i;
+            const el = quizForm.elements[name];
+            let val = "";
+            if (el) { // radio NodeList or single input
+              if (el.length === undefined) {
+                val = el.value || "";
+              } else {
+                for (let r=0;r<el.length;r++){
+                  if (el[r].checked) { val = el[r].value; break; }
+                }
+              }
+            }
+            if (val === correct[name]) score++;
+          }
+
+          const formData = new FormData(quizForm);
+          const studentName = formData.get("name") || "Anonymous";
+          const studentGrade = formData.get("grade") || "";
+
+          // Show result to student
+          const resultEl = document.getElementById("quizResult");
+          resultEl.textContent = `${studentName}, your score is ${score}/10.`;
+
+          // Send to Google Apps Script (replace with your URL)
+          const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyhuUnpxS9Vvx8h9c3ZlqqQszAhQIImFQw35xmMEww0Z5hr9YEPwcLOwbNCFkzaCAoO/exec"; // <-- replace this
+          if (WEB_APP_URL && WEB_APP_URL.indexOf("YOUR_WEB_APP_URL") === -1) {
+            // Use URLSearchParams to send as form-encoded which Apps Script receives in e.parameter
+            const payload = new URLSearchParams();
+            payload.append("name", studentName);
+            payload.append("grade", studentGrade);
+            payload.append("score", score);
+
+            fetch(WEB_APP_URL, {
+              method: "POST",
+              body: payload
+            })
+            .then(r => r.text())
+            .then(txt => console.log("Server response:", txt))
+            .catch(err => console.error("Error sending to Google Script:", err));
+          } else {
+            console.warn("WEB_APP_URL not set — not sending results to Google Sheets.");
+          }
+
+          // Optionally navigate to a 'Thank you' or keep on quiz
+          // window.showSection('intro');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+
+
